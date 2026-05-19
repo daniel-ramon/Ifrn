@@ -1,0 +1,10 @@
+Redes neurais artificiais são modelos computacionais inspirados no cérebro humano.
+Elas são compostas por neurônios artificiais organizados em camadas.
+
+O aprendizado profundo (Deep Learning) é um subconjunto do machine learning.
+Ele utiliza redes neurais com muitas camadas.
+
+Embeddings são representações vetoriais de palavras ou textos em um espaço contínuo.
+Eles permitem que máquinas entendam similaridade semântica.
+
+FAISS é uma biblioteca para busca eficiente de similaridade vetorial em larga escala.
